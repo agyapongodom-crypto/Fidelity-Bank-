@@ -1,0 +1,517 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    width:100%;
+    height:80px;
+    background:#ffffff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 50px;
+    border-bottom:1px solid #ddd;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+}
+
+/* LEFT SIDE */
+.logo-section{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-section img{
+    width:45px;
+    height:45px;
+    object-fit:contain;
+}
+
+.logo-section h2{
+    color:#007a33; /* Fidelity green */
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* RIGHT SIDE */
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#007a33;
+}
+
+/* BUTTON */
+.banking-btn{
+    background:#f58220; /* Fidelity orange */
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:8px;
+    transition:0.3s;
+}
+
+.banking-btn:hover{
+    background:#e36f0a;
+}
+
+.banking-btn span{
+    font-size:12px;
+}
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#ffffff;
+}
+
+/* MAIN SECTION */
+.hero{
+    width:90%;
+    max-width:1400px;
+    margin:120px auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:60px;
+}
+
+/* LEFT SIDE */
+.left-side{
+    flex:1;
+}
+
+.left-side h1{
+    font-size:60px;
+    font-weight:700;
+    color:#111;
+    margin-bottom:20px;
+    line-height:1.1;
+}
+
+.description{
+    font-size:18px;
+    color:#666;
+    margin-bottom:35px;
+    max-width:600px;
+}
+
+/* BUTTONS */
+.loan-buttons{
+    display:flex;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.loan-buttons button{
+    padding:14px 30px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    background:#f1f1f1;
+}
+
+.active-btn{
+    background:#f58220 !important;
+    color:white;
+}
+
+/* FORM */
+.form-box{
+    width:100%;
+}
+
+.form-group{
+    margin-bottom:30px;
+}
+
+.form-group label{
+    display:block;
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.form-group input,
+.form-group select{
+    width:100%;
+    height:65px;
+    border:none;
+    border-radius:15px;
+    background:#efefef;
+    padding:0 20px;
+    font-size:18px;
+    color:#555;
+}
+
+.form-group select{
+    cursor:pointer;
+}
+
+/* RIGHT SIDE */
+.right-side{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.right-side img{
+    width:100%;
+    max-width:650px;
+    height:750px;
+    object-fit:cover;
+    border-radius:20px;
+}
+
+/* CALCULATE BUTTON */
+.calculate-section{
+    margin-top:10px;
+}
+
+.calculate-btn{
+    background:#f58220;
+    color:white;
+    border:none;
+    padding:16px 40px;
+    font-size:18px;
+    font-weight:600;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.calculate-btn:hover{
+    background:#e36f0a;
+}
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+/* =========================
+   MOBILE BANKING SECTION
+========================= */
+
+.mobile-banking{
+    min-height:700px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px 100px;
+    background:#efefef;
+}
+
+.mobile-content{
+    flex:1;
+    max-width:700px;
+}
+
+.mobile-content h1{
+    font-size:72px;
+    color:#222;
+    margin-bottom:25px;
+}
+
+.mobile-content p{
+    font-size:24px;
+    line-height:1.7;
+    color:#222;
+    margin-bottom:60px;
+}
+
+/* APP BUTTONS */
+
+.store-buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.store-btn{
+    width:250px;
+    height:85px;
+    background:#262626;
+    color:white;
+    text-decoration:none;
+    border-radius:15px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding-left:25px;
+}
+
+.small{
+    font-size:14px;
+}
+
+.big{
+    font-size:38px;
+    font-weight:bold;
+}
+
+/* IMAGE */
+
+.mobile-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.mobile-image img{
+    width:100%;
+    max-width:750px;
+}
+
+/* =========================
+   NEWSLETTER SECTION
+========================= */
+
+.newsletter{
+    background:#5d5b51;
+    color:white;
+    padding:70px 100px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-brand{
+    width:35%;
+}
+
+.brand-row{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.logo-circle{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:white;
+    color:#f58220;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:50px;
+    font-weight:bold;
+}
+
+.brand-text{
+    display:flex;
+    gap:10px;
+    align-items:center;
+}
+
+.fidelity{
+    font-size:70px;
+    font-weight:bold;
+    font-style:italic;
+}
+
+.bank{
+    font-size:50px;
+}
+
+.footer-brand p{
+    font-size:32px;
+    margin-left:120px;
+    font-style:italic;
+}
+
+.newsletter-content{
+    width:55%;
+}
+
+.newsletter-content h2{
+    font-size:70px;
+    margin-bottom:35px;
+}
+
+.subscribe-box{
+    display:flex;
+    overflow:hidden;
+    border-radius:25px;
+}
+
+.subscribe-box input{
+    flex:1;
+    height:80px;
+    border:none;
+    padding:0 25px;
+    font-size:22px;
+    outline:none;
+}
+
+.subscribe-box button{
+    width:300px;
+    border:none;
+    background:#f58220;
+    color:white;
+    font-size:24px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#5c5a50;
+    display:flex;
+    justify-content:space-between;
+    padding:60px 100px;
+    color:white;
+    flex-wrap:wrap;
+}
+
+.footer-column{
+    width:22%;
+}
+
+/* MAIN HEADINGS */
+
+.footer-column h2{
+    color:#ff8c26;
+    font-size:58px;
+    font-weight:700;
+    margin-bottom:40px;
+}
+
+/* SUB HEADINGS */
+
+.footer-column h3{
+    font-size:28px;
+    margin-bottom:25px;
+}
+
+.activate{
+    color:#ff8c26;
+    margin-top:80px;
+}
+
+/* PARAGRAPHS */
+
+.footer-column p{
+    font-size:22px;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.footer-column p a{
+    color:white;
+}
+
+/* LINKS */
+
+.footer-column ul{
+    list-style:none;
+}
+
+.footer-column ul li{
+    margin-bottom:28px;
+}
+
+.footer-column ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+    transition:0.3s;
+}
+
+.footer-column ul li a:hover{
+    color:#ff8c26;
+}
+
+/* HIGHLIGHTED LINK */
+
+.highlight{
+    color:#ff8c26 !important;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+
+    .footer{
+        flex-direction:column;
+        gap:50px;
+    }
+
+    .footer-column{
+        width:100%;
+    }
+}
+
+:root {
+  --bg-color: #515249;
+  --orange-text: #e67e22;
+  --white-text: #ffffff;
+  --muted-text: #b3b3b3;
+  --icon-bg: #1a1a1a;
+  --fb-blue: #3b5998;
+  --yt-red: #ff0000;
+  --li-blue: #0077b5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-color);
+  font-family: Arial, sans-serif;
+  color: var(--white-text);
+  padding: 40px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
